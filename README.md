@@ -4,6 +4,10 @@
 
 **Find parking across Delhi**
 
+*Know where to park, what it costs and whether there's space, before you leave home.*
+
+[Features](#features) · [How it works](#how-it-works) · [Getting started](#getting-started) · [Contributing](#contributing)
+
 [![CI](https://github.com/krsngh/parqo/actions/workflows/ci.yml/badge.svg)](https://github.com/krsngh/parqo/actions/workflows/ci.yml)
 ![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=nextdotjs)
 ![React](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white)
@@ -16,7 +20,18 @@
 
 ---
 
-Parqo is a map-first web app for the everyday Delhi problem of not knowing where you will park, what it will cost, or whether there will be space when you arrive. It combines published municipal and metro tariffs with availability reported by drivers standing next to the spot, and adds the things most parking apps ignore: EV connectors, owner-rented private driveways, and the cheaper metro-parking fallback when a destination is full.
+## The idea
+
+Twenty minutes circling Connaught Place. A ₹100 ticket for a lot that turns out to be full. A charger that doesn't fit your car. In Delhi, parking is a guessing game, and every wrong guess costs time, fuel and patience.
+
+**Parqo replaces the guessing with answers.** It is a map-first web app that shows where you can park, what it really costs, and whether there is space right now, based on published municipal tariffs and reports from drivers standing next to the spot. It also covers what most parking apps ignore: EV connectors, driveways that owners rent out by the hour, and a cheaper Delhi Metro park-and-ride option when your destination is full.
+
+| | |
+| --- | --- |
+| **Know before you go** | Real tariff wording per spot, EV connector and speed, and owner hours for private spots |
+| **Plan the whole trip** | Search a destination and see only the parking along the way, with a metro fallback when it's full |
+| **Trust what you see** | Live driver reports, checked server-side for proximity and spam, and a moderated queue for new spots |
+| **Built to be fast** | Installable on your phone, dark map UI, no sign-up and no ads |
 
 ## Features
 
