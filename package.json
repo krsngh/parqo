@@ -4,14 +4,14 @@
   "description": "Find parking across Delhi: public lots, private driveways and EV charging, ranked by distance and price, with live availability from drivers.",
   "private": true,
   "license": "MIT",
-  "author": "Krish Singh (https://github.com/singhkrish2006)",
-  "homepage": "https://github.com/singhkrish2006/parqo#readme",
+  "author": "Krish Singh (https://github.com/krsngh)",
+  "homepage": "https://github.com/krsngh/parqo#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/singhkrish2006/parqo.git"
+    "url": "git+https://github.com/krsngh/parqo.git"
   },
   "bugs": {
-    "url": "https://github.com/singhkrish2006/parqo/issues"
+    "url": "https://github.com/krsngh/parqo/issues"
   },
   "keywords": [
     "parking",

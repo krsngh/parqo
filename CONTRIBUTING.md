@@ -23,7 +23,7 @@ Found a security problem? Do not open a public issue. Follow
 You need Node.js 22 or newer and npm.
 
 ```bash
-git clone https://github.com/singhkrish2006/parqo.git
+git clone https://github.com/krsngh/parqo.git
 cd parqo
 npm install
 npm run dev

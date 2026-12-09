@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Thanks for taking the time to report this. For security problems, please
-        use [private reporting](https://github.com/singhkrish2006/parqo/security/advisories/new)
+        use [private reporting](https://github.com/krsngh/parqo/security/advisories/new)
         instead of a public issue.
   - type: textarea
     id: what-happened

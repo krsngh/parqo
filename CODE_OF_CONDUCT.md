@@ -41,9 +41,9 @@ Maintainers may edit or remove comments, commits, issues and other
 contributions that do not follow this code, and may temporarily or permanently
 ban anyone whose behaviour they consider harmful.
 
-To report a problem, contact the maintainer [@singhkrish2006](https://github.com/singhkrish2006)
+To report a problem, contact the maintainer [@krsngh](https://github.com/krsngh)
 through GitHub. For anything sensitive, use a
-[private security advisory](https://github.com/singhkrish2006/parqo/security/advisories/new)
+[private security advisory](https://github.com/krsngh/parqo/security/advisories/new)
 so the report is not public. Reports are handled in confidence and every
 report is reviewed.
 
