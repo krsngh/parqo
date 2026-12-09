@@ -5,6 +5,11 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    ignore:
+      # eslint-config-next's bundled React plugin doesn't support ESLint 10 yet
+      # (it crashes with "getFilename is not a function"). Revisit when it does.
+      - dependency-name: eslint
+        update-types: ["version-update:semver-major"]
     groups:
       production:
         dependency-type: production
