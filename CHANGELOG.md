@@ -34,5 +34,5 @@ First public version.
 - Privacy page, accessible dialogs and reduced-motion support.
 - Unit tests, GitHub Actions CI and project documentation.
 
-[Unreleased]: https://github.com/singhkrish2006/parqo/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/singhkrish2006/parqo/releases/tag/v0.1.0
+[Unreleased]: https://github.com/krsngh/parqo/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/krsngh/parqo/releases/tag/v0.1.0

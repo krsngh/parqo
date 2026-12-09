@@ -15,7 +15,7 @@ commit on `main`.
 **Please do not open a public issue for security problems.**
 
 Report it privately using GitHub's
-[private vulnerability reporting](https://github.com/singhkrish2006/parqo/security/advisories/new).
+[private vulnerability reporting](https://github.com/krsngh/parqo/security/advisories/new).
 Include:
 
 - what the problem is and where (file, endpoint, table or page),

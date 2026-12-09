@@ -4,7 +4,7 @@
 
 **Find parking across Delhi**
 
-[![CI](https://github.com/singhkrish2006/parqo/actions/workflows/ci.yml/badge.svg)](https://github.com/singhkrish2006/parqo/actions/workflows/ci.yml)
+[![CI](https://github.com/krsngh/parqo/actions/workflows/ci.yml/badge.svg)](https://github.com/krsngh/parqo/actions/workflows/ci.yml)
 ![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=nextdotjs)
 ![React](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)
@@ -84,7 +84,7 @@ flowchart LR
 **Prerequisites:** Node.js 22 or newer and npm.
 
 ```bash
-git clone https://github.com/singhkrish2006/parqo.git
+git clone https://github.com/krsngh/parqo.git
 cd parqo
 npm install
 cp .env.local.example .env.local   # optional for local development
@@ -217,7 +217,7 @@ Already shipped: installable PWA with an offline page, server-enforced report ru
 
 ## Contributing
 
-Issues and pull requests are welcome, and wrong or outdated parking data is one of the most useful things you can report. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the setup, the checks to run and the data guidelines, and please follow the [Code of Conduct](CODE_OF_CONDUCT.md). Open an issue with the [data correction](https://github.com/singhkrish2006/parqo/issues/new?template=data_correction.yml) template to fix a spot.
+Issues and pull requests are welcome, and wrong or outdated parking data is one of the most useful things you can report. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the setup, the checks to run and the data guidelines, and please follow the [Code of Conduct](CODE_OF_CONDUCT.md). Open an issue with the [data correction](https://github.com/krsngh/parqo/issues/new?template=data_correction.yml) template to fix a spot.
 
 To report a security problem, follow [SECURITY.md](SECURITY.md) instead of opening a public issue.
 
