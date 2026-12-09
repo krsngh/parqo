@@ -1,0 +1,54 @@
+name: Bug report
+description: Something in Parqo isn't working as it should
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. For security problems, please
+        use [private reporting](https://github.com/singhkrish2006/parqo/security/advisories/new)
+        instead of a public issue.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the app
+        2. Click on ...
+        3. See the problem
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Map and pins
+        - Spot list and filters
+        - Route search / Park & Ride
+        - Reporting a status
+        - Suggesting a spot
+        - Watch and notifications
+        - Install (PWA) / offline
+        - Database / API
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and device
+      placeholder: "Chrome 140 on Android 15"
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or console output
+      description: Drag images in, or paste any errors from the browser console.

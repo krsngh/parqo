@@ -1,0 +1,45 @@
+name: Data correction
+description: A spot is in the wrong place, has the wrong price, or no longer exists
+title: "[Data]: "
+labels: ["data", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Parqo's value is trustworthy data. Thank you for helping keep it accurate.
+        To propose a brand new spot, you can also use the in-app **Suggest a parking spot** button.
+  - type: input
+    id: spot
+    attributes:
+      label: Which spot?
+      placeholder: "Karol Bagh Market"
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is wrong?
+      options:
+        - Wrong location
+        - Wrong price or tariff
+        - Wrong type (public / private / lot / street)
+        - EV charging details are wrong
+        - Private spot hours are wrong
+        - The spot is closed or no longer exists
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What should it say?
+      description: Give the correct value.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: How do you know?
+      description: Link an official rate card or notice, attach a photo, or say that you checked on site and when.
+    validations:
+      required: true

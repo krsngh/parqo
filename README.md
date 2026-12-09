@@ -10,6 +10,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-Postgres-3ecf8e?logo=supabase&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-41%20passing-b6ff3a)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 </div>
 
@@ -216,8 +217,12 @@ Already shipped: installable PWA with an offline page, server-enforced report ru
 
 ## Contributing
 
-Issues and pull requests are welcome. Please run `npm run lint`, `npm run typecheck` and `npm test` before opening a pull request. Changes to `src/data/spots.ts` should be followed by `npm run schema:gen`.
+Issues and pull requests are welcome, and wrong or outdated parking data is one of the most useful things you can report. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the setup, the checks to run and the data guidelines, and please follow the [Code of Conduct](CODE_OF_CONDUCT.md). Open an issue with the [data correction](https://github.com/singhkrish2006/parqo/issues/new?template=data_correction.yml) template to fix a spot.
+
+To report a security problem, follow [SECURITY.md](SECURITY.md) instead of opening a public issue.
+
+Release notes live in [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
-No open-source licence has been chosen yet, so all rights are reserved by the author. A licence will be added before the code is opened to outside contributions.
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Krish Singh.
