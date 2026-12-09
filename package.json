@@ -37,12 +37,12 @@
     "schema:gen": "node --experimental-strip-types scripts/gen-schema.mjs"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.116.0",
+    "@supabase/supabase-js": "^2.120.0",
     "leaflet": "^1.9.4",
-    "lucide-react": "^1.47.0",
-    "next": "16.3.5",
-    "react": "19.2.8",
-    "react-dom": "19.2.8",
+    "lucide-react": "^1.88.0",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "react-leaflet": "^5.0.0"
   },
   "devDependencies": {
