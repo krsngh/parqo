@@ -1,3 +1,5 @@
+import { osmSpots } from "./osmSpots";
+
 export type SpotStatus = "open" | "limited" | "full" | "unknown";
 export type Ownership = "public" | "private";
 
@@ -43,7 +45,7 @@ const MONUMENT_NOTE = "₹20/hr (ASI-managed monument parking)";
 // site tier at Karol Bagh (₹40 for hour 1, rising per hour, ₹300/day cap),
 // and Select Citywalk's posted mall tariff (₹100 for the first 4 hrs,
 // ₹20/hr after). Private listings are owner-set, not government tariffs.
-export const spots: Spot[] = [
+const curatedSpots: Spot[] = [
   {
     id: "cp-inner-circle",
     name: "Connaught Place — Inner Circle",
@@ -265,3 +267,7 @@ export const spots: Spot[] = [
   { id: "punjabi-bagh-driveway", name: "Punjabi Bagh — Resident Driveway", lat: 28.67, lng: 77.133, status: "open", verified: false, type: "Private driveway", ownership: "private", pricePerHour: 15, priceNote: "₹15/hr — set by the owner", charging: false, connectorType: null, chargingSpeedKw: null, availability: { days: [1, 2, 3, 4, 5], start: "09:00", end: "18:00" } },
   { id: "shalimar-bagh-society", name: "Shalimar Bagh — Society Slot", lat: 28.715, lng: 77.165, status: "open", verified: true, type: "Private society parking", ownership: "private", pricePerHour: 25, priceNote: "₹25/hr — set by the owner", charging: true, connectorType: "Type 2 (AC)", chargingSpeedKw: 7, availability: { days: [0, 1, 2, 3, 4, 5, 6], start: "08:00", end: "22:00" } },
 ];
+
+// Hand-checked spots first, then every other lot and charger OpenStreetMap
+// knows about in Delhi (unverified until someone confirms them).
+export const spots: Spot[] = [...curatedSpots, ...osmSpots];

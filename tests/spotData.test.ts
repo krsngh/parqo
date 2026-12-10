@@ -28,7 +28,10 @@ describe("spot catalogue integrity", () => {
     for (const s of spots) {
       if (s.charging) {
         expect(s.connectorType, s.name).toBeTruthy();
-        expect(s.chargingSpeedKw, s.name).toBeGreaterThan(0);
+        // Imported (unverified) chargers often have no published speed.
+        if (s.verified || s.chargingSpeedKw !== null) {
+          expect(s.chargingSpeedKw, s.name).toBeGreaterThan(0);
+        }
       } else {
         expect(s.connectorType, s.name).toBeNull();
         expect(s.chargingSpeedKw, s.name).toBeNull();
