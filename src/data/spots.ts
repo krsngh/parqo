@@ -1,4 +1,4 @@
-import { osmSpots } from "./osmSpots";
+import { osmSpots } from "./osmSpots.ts";
 
 export type SpotStatus = "open" | "limited" | "full" | "unknown";
 export type Ownership = "public" | "private";
