@@ -6,7 +6,7 @@
 
 *Know where to park, what it costs and whether there's space, before you leave home.*
 
-**[Try it live →](https://parqo-zeta.vercel.app)**
+**[Try it live →](https://parqo-delhi.vercel.app)**
 
 [Features](#features) · [How it works](#how-it-works) · [Getting started](#getting-started) · [Contributing](#contributing)
 
