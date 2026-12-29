@@ -6,6 +6,11 @@ to follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Fixed
+
+- The search banner no longer stays on "Routing to ..." when a route can't be
+  loaded.
+
 ## [0.1.0]
 
 First public version.

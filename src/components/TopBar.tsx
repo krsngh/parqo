@@ -137,7 +137,7 @@ export default function TopBar(props: Props) {
           <RouteIcon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
           {routeReady
             ? `Showing spots along the way to ${destinationName}`
-            : `Routing to ${destinationName}...`}
+            : `No route to ${destinationName} right now — search again to retry`}
         </div>
       )}
 
