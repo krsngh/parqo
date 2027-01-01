@@ -10,6 +10,10 @@ updates:
       # (it crashes with "getFilename is not a function"). Revisit when it does.
       - dependency-name: eslint
         update-types: ["version-update:semver-major"]
+      # eslint-config-next only accepts TypeScript below 6.1, so TypeScript 7 makes
+      # npm ci fail with ERESOLVE. Revisit when it does.
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
     groups:
       production:
         dependency-type: production
